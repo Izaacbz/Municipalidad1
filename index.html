@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Municipalidad de La Unión Copán</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- AOS Animations -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <!-- Animate CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Estilos unificados -->
+  <style>
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      /* bloquea el scroll lateral */
+    }
+
+    * {
+      box-sizing: border-box;
+      /* evita que padding/border rompan el ancho */
+    }
+
+
+    /* Body y fuentes */
+    body {
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    /* Fondos pastel por sección */
+    #inicio {
+      background-color: #ffffff;
+    }
+
+    #proyecto {
+      background-color: #f0fff4;
+    }
+
+    #noticias {
+      background-color: #fffaf0;
+    }
+
+    #unidades {
+      background-color: #f0f8ff;
+    }
+
+    #la-union {
+      background-color: #fff5f5;
+    }
+
+    #contacto {
+      background-color: #f9fff0;
+    }
+
+    footer {
+      background-color: #1f2937;
+    }
+
+    /* Navbar */
+    .custom-link {
+      position: relative;
+      font-weight: 500;
+      color: #014421 !important;
+      margin: 0 10px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .custom-link:hover {
+      color: #ffcc00 !important;
+    }
+
+    .custom-link::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 3px;
+      left: 0;
+      bottom: -3px;
+      background-color: #0077b6;
+      transition: width 0.3s ease-in-out;
+    }
+
+    .custom-link:hover::after {
+      width: 100%;
+    }
+
+    .navbar-nav {
+      flex-wrap: wrap;
+    }
+
+    .navbar-nav .nav-link.custom-link:hover {
+      color: #28a745;
+      transform: translateY(-2px);
+    }
+
+    .navbar-nav .btn-login {
+      background: #014421;
+      color: white;
+      font-weight: 500;
+      border-radius: 20px;
+      padding: 6px 18px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .navbar-nav .btn-login:hover {
+      background-color: #28a745;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    /* Botones modernos */
+    .btn-modern {
+      border-radius: 50px;
+      padding: 8px 20px;
+      font-weight: 500;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .btn-success-modern {
+      background-color: #c7f0d8;
+      color: #014421;
+    }
+
+    .btn-success-modern:hover {
+      background-color: #b0e6c4;
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-primary-modern {
+      background-color: #cce7ff;
+      color: #0077b6;
+    }
+
+    .btn-primary-modern:hover {
+      background-color: #b3dbff;
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-warning-modern {
+      background-color: #fff8cc;
+      color: #ffcc00;
+    }
+
+    .btn-warning-modern:hover {
+      background-color: #fff1b3;
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Cards y badges */
+    .transition,
+    .card.transition {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .transition:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .badge {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .badge:hover {
+      transform: scale(1.1);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Botones outline hover */
+    .btn-outline-success:hover {
+      background-color: #d1f0d8;
+      border-color: #28a745;
+      color: #014421;
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-outline-primary:hover {
+      background-color: #cce0ff;
+      border-color: #007bff;
+      color: #004080;
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-outline-warning:hover {
+      background-color: #fff4cc;
+      border-color: #ffc107;
+      color: #995c00;
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-outline-danger:hover {
+      background-color: #ffdada;
+      border-color: #dc3545;
+      color: #800000;
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Inputs y textarea focus */
+    input,
+    textarea {
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      box-shadow: 0 0 8px rgba(0, 128, 0, 0.2);
+      border-color: #28a745;
+    }
+
+    /* Carruseles y hero */
+    .carousel-bg {
+      height: 70vh;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .carousel-caption h1 {
+      font-size: 2.5rem;
+    }
+
+    .carousel-caption p {
+      font-size: 1.1rem;
+    }
+
+    .carousel-caption .btn {
+      font-size: 1rem;
+    }
+
+    .gallery-img {
+      width: 100%;
+      max-width: 2000px;
+      height: 600px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Footer */
+    .footer-link {
+      display: inline-block;
+      color: #ddd;
+      margin: 5px 0;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .footer-link:hover {
+      color: #28a745;
+      transform: translateX(5px);
+    }
+
+    .footer-social {
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      transition: all 0.3s ease;
+    }
+
+    .footer-social:hover {
+      transform: scale(1.2) rotate(10deg);
+    }
+
+    /* Responsive móviles */
+    @media (max-width: 678px) {
+      #heroCarousel .carousel-caption {
+        bottom: 10%;
+        left: 5%;
+        right: 5%;
+        text-align: center;
+        padding: 10px 15px;
+      }
+
+      #heroCarousel .carousel-caption h1 {
+        font-size: 1.8rem;
+      }
+
+      #heroCarousel .carousel-caption p {
+        font-size: 0.95rem;
+      }
+
+      #heroCarousel .carousel-caption .btn {
+        font-size: 0.85rem;
+        padding: 8px 16px;
+      }
+
+      .carousel-bg {
+        height: 50vh;
+      }
+
+      /* Ajustes generales para móviles */
+      section {
+        padding: 60px 0;
+      }
+
+      h2 {
+        font-size: 1.8rem;
+      }
+
+      .lead {
+        font-size: 1rem;
+      }
+
+      .btn-modern {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .navbar-nav {
+        width: 100%;
+      }
+
+      .navbar-nav .nav-link {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+      }
+
+      .navbar-nav .btn-login {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+        width: auto;
+        margin: 10px auto;
+      }
+
+      .navbar-collapse {
+        margin-top: 15px;
+      }
+
+      /* Ajustes para tablets */
+      .carousel-caption h1 {
+        font-size: 2rem !important;
+      }
+
+      .carousel-caption p {
+        font-size: 1rem !important;
+      }
+    }
+
+    /* Responsive para dispositivos muy pequeños */
+    @media (max-width: 480px) {
+      #heroCarousel .carousel-caption h1 {
+        font-size: 1.5rem !important;
+      }
+
+      #heroCarousel .carousel-caption p {
+        font-size: 0.85rem !important;
+      }
+
+      #heroCarousel .carousel-caption .btn {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+      }
+
+      .navbar-brand {
+        font-size: 1rem;
+      }
+
+      .navbar-brand img {
+        width: 40px !important;
+        height: 40px !important;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      .card-body h5 {
+        font-size: 1rem;
+      }
+
+      .btn-modern {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+      }
+    }
+
+    /* Ajustes para imágenes responsivas */
+    .img-fluid {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Mejoras de accesibilidad táctil */
+    .btn,
+    .nav-link {
+      min-height: 44px;
+      min-width: 44px;
+    }
+
+    /* Ajustes para formularios en móviles */
+    @media (max-width: 768px) {
+
+      input,
+      textarea,
+      select {
+        font-size: 16px;
+        /* Previene zoom en iOS */
+      }
+    }
+  </style>
+</head>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, easing: "ease-in-out", once: true });
+</script>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container-fluid">
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+        <img src="img/download.jpg" alt="Logo" class="me-2 rounded" style="width: 60px; height: 60px" />
+        Municipalidad La Unión
+      </a>
+
+      <!-- Hamburger -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+        <div class="navbar-nav text-center">
+          <a class="nav-link active custom-link" aria-current="page" href="#inicio">Inicio</a>
+          <a class="nav-link custom-link" href="#">Nosotros</a>
+          <a class="nav-link custom-link" href="#">Proyectos</a>
+          <a class="nav-link custom-link" href="#">Comunidades</a>
+          <a class="nav-link custom-link" href="#">Unidades</a>
+          <a class="nav-link custom-link" href="#">Contacto</a>
+          <a class="btn btn-login ms-2 mt-2 mt-lg-0" href="#">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Inicio / Hero -->
+  <section id="inicio">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4500">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="carousel-bg" style="
+          background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0)),
+                      url('img/WhatsApp Image 2025-08-22 at 2.20.57 PM (4).jpeg') center/cover no-repeat;
+          height: 70vh;">
+          </div>
+          <div class="carousel-caption d-block d-sm-block text-start" data-aos="fade-up" data-aos-delay="4500">
+            <h1 class="fw-bold text-warning display-4">Municipalidad de La Unión Copán</h1>
+            <p class="lead text-light">Tabajando para llevar el desarrollo a cada una de las comunidades y caserios
+              de
+              nuestra Unión Copán.</p>
+            <a href="#proyecto" class="btn btn-modern btn-success-modern btn-lg mt-3">Conocer más</a>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="carousel-bg" style="
+          background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0)),
+                      url('img/WhatsApp Image 2025-08-22 at 2.20.58 PM (2).jpeg') center/cover no-repeat;
+          height: 70vh;">
+          </div>
+          <div class="carousel-caption d-block d-sm-block text-start" data-aos="fade-up" data-aos-delay="4500">
+            <h1 class="fw-bold text-warning display-4">Municipalidad de La Unión Copán</h1>
+            <p class="lead text-light">Tabajando para llevar el desarrollo a cada una de las comunidades y caserios
+              de
+              nuestra Unión Copán.</p>
+            <a href="#proyecto" class="btn btn-modern btn-success-modern btn-lg mt-3">Conocer más</a>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="carousel-bg" style="
+          background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0)),
+                      url('img/WhatsApp Image 2025-08-22 at 2.20.58 PM (1).jpeg') center/cover no-repeat;
+          height: 70vh;">
+          </div>
+          <div class="carousel-caption d-block d-sm-block text-start" data-aos="fade-up" data-aos-delay="200">
+            <h1 class="fw-bold text-warning display-4">Municipalidad de La Unión Copán</h1>
+            <p class="lead text-light">Tabajando para llevar el desarrollo a cada una de las comunidades y caserios
+              de
+              nuestra Unión Copán.</p>
+            <a href="#proyecto" class="btn btn-modern btn-success-modern btn-lg mt-3">Conocer más</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyecto -->
+  <section id="proyecto">
+    <div class="container" data-aos="fade-up">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 mb-4 mb-md-0">
+          <div id="smallCarousel" class="carousel slide carousel-fade shadow-sm rounded" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="3000">
+                <img src="img/D_dzkO4WkAEKNbr.jpg" class="d-block w-100 img-fluid rounded"
+                  style="max-height: 300px; object-fit: cover" alt="Slide 1" />
+              </div>
+              <div class="carousel-item" data-bs-interval="3000">
+                <img src="img/Km-copan2-707199_LP1301479_MG286597182.jpg" class="d-block w-100 img-fluid rounded"
+                  style="max-height: 300px; object-fit: cover" alt="Slide 2" />
+              </div>
+              <div class="carousel-item" data-bs-interval="3000">
+                <img src="https://www.honduras.com/wp-content/uploads/2022/03/D8RfCstXUAAQH7m.jpg"
+                  class="d-block w-100 img-fluid rounded" style="max-height: 300px; object-fit: cover" alt="Slide 3" />
+              </div>
+            </div>
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#smallCarousel" data-bs-slide-to="0" class="active bg-success"
+                aria-current="true"></button>
+              <button type="button" data-bs-target="#smallCarousel" data-bs-slide-to="1" class="bg-primary"></button>
+              <button type="button" data-bs-target="#smallCarousel" data-bs-slide-to="2" class="bg-warning"></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <h2 class="fw-bold text-dark mb-3">Nuestro Proyecto</h2>
+          <p class="text-secondary lead">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quia sapiente ipsa quisquam excepturi iure rem
+            omnis vel, odit tenetur repellendus ad nam ab ducimus deleniti ipsam expedita! Mollitia, error unde?
+          </p>
+          <a href="#" class="btn btn-modern btn-success-modern">Conocer más</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Noticias Destacadas -->
+  <section id="noticias" class="py-5" style="background-color: #fefcfb" data-aos="fade-up">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5" style="font-family: 'Poppins', sans-serif">
+        Noticias Destacadas
+      </h2>
+
+      <div class="row g-5">
+        <!-- g-5 para más separación entre columnas y filas -->
+        <!-- Noticia 1 -->
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm rounded-3 transition"
+            style="background-color: #e9f7ef; padding: 20px">
+            <img src="img/509272100_122104935728908681_1517966413388281727_n.jpg" class="card-img-top rounded-top mb-3"
+              alt="Noticia 1" style="height: 200px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-success mb-2">
+                ¡Seguimos construyendo bienestar para nuestras familias!
+              </h5>
+              <p class="text-secondary">
+                La Municipalidad de La Unión, Copán, continúa trabajando por mejorar la calidad de vida de nuestra
+                gente.
+                Gracias a un importante proyecto de mejoramiento de viviendas en el casco urbano
+              </p>
+              <a href="#" class="btn btn-outline-success btn-sm mt-2">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Noticia 2 -->
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm rounded-3 transition"
+            style="background-color: #e6f0ff; padding: 20px">
+            <img src="img/508395012_122103764750908681_3001085001004895699_n.jpg" class="card-img-top rounded-top mb-3"
+              alt="Noticia 2" style="height: 200px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-primary mb-2">
+                ¡Buenas noticias para la educación de nuestros niños!
+              </h5>
+              <p class="text-secondary">
+                La Municipalidad se complace en informar a toda la comunidad del Kelix, en La Unión, que hemos
+                realizado
+                importantes mejoras en el Jardin de Niños Humberto Barnica Milla.
+              </p>
+              <a href="#" class="btn btn-outline-primary btn-sm mt-2">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Noticia 3 -->
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm rounded-3 transition"
+            style="background-color: #fff9e6; padding: 20px">
+            <img src="img/484134257_965530172434902_2073837041075299189_n.jpg" class="card-img-top rounded-top mb-3"
+              alt="Noticia 3" style="height: 200px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-warning mb-2">
+                Continuamos dando Mantenimiento de Calle
+              </h5>
+              <p class="text-secondary">
+                Esta vez en la Comunidad de Santa Cruz , hacia San Miguel.
+              </p>
+              <a href="#" class="btn btn-outline-warning btn-sm mt-2">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Noticia 4 -->
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm rounded-3 transition"
+            style="background-color: #fbeaea; padding: 20px">
+            <img src="img/484868944_965332515788001_7233493412373025691_n.jpg" class="card-img-top rounded-top mb-3"
+              alt="Noticia 4" style="height: 200px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-danger mb-2">Título de la Noticia 4</h5>
+              <p class="text-secondary">
+                Avanzamos día a día con las Escuelas de nuestro municipio
+                Llegando a cada una de las comunidades a hacer los respectivos mejoramientos y construcciones de
+                algunos
+                centros Educativos .
+                Así Culmina este proyecto de la mejor forma, esta vez fue la Remodelación de La Escuela en la
+                Comunidad
+                de La Laguna.
+              </p>
+              <a href="#" class="btn btn-outline-danger btn-sm mt-2">Ver más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animación hover cards -->
+    <style>
+      .transition {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .transition:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .btn-outline-success:hover {
+        background-color: #d1f0d8;
+        border-color: #28a745;
+        color: #014421;
+      }
+
+      .btn-outline-primary:hover {
+        background-color: #cce0ff;
+        border-color: #007bff;
+        color: #004080;
+      }
+
+      .btn-outline-warning:hover {
+        background-color: #fff4cc;
+        border-color: #ffc107;
+        color: #995c00;
+      }
+
+      .btn-outline-danger:hover {
+        background-color: #ffdada;
+        border-color: #dc3545;
+        color: #800000;
+      }
+    </style>
+  </section>
+
+  <!-- Unidades Municipales -->
+  <section id="unidades" class="py-5" style="background-color: #f9fdfb" data-aos="fade-up">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5" style="font-family: 'Poppins', sans-serif">
+        Unidades Municipales
+      </h2>
+
+      <div class="row g-4">
+        <!-- Catastro -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm rounded-3 text-center p-3 transition"
+            style="background-color: #e9f7ef">
+            <img src="img/hq720.jpg" class="card-img-top rounded mb-3" alt="Catastro"
+              style="height: 180px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-success mb-2">Catastro</h5>
+              <span class="badge bg-success me-1 mb-1">Predios</span>
+              <span class="badge bg-primary me-1 mb-1">Mapas</span>
+              <span class="badge bg-warning text-dark mb-1">Registros</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tesorería -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm rounded-3 text-center p-3 transition"
+            style="background-color: #e6f0ff">
+            <img src="img/que-es-la-tesoreria-de-una-empresa.png" class="card-img-top rounded mb-3" alt="Tesorería"
+              style="height: 180px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-primary mb-2">Tesorería</h5>
+              <span class="badge bg-primary me-1 mb-1">Impuestos</span>
+              <span class="badge bg-success me-1 mb-1">Pagos</span>
+              <span class="badge bg-danger mb-1">Multas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- UMA -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm rounded-3 text-center p-3 transition"
+            style="background-color: #fff9e6">
+            <img src="img/uma-b-dfc6-4440-853d-cd757ea8cc4c.webp" class="card-img-top rounded mb-3" alt="UMA"
+              style="height: 180px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-warning mb-2">UMA</h5>
+              <span class="badge bg-warning text-dark me-1 mb-1">Ambiente</span>
+              <span class="badge bg-success me-1 mb-1">Proyectos</span>
+              <span class="badge bg-primary mb-1">Educación</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desarrollo Social -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm rounded-3 text-center p-3 transition"
+            style="background-color: #fbeaea">
+            <img src="img/Regionales_11287_0_EH611302_MG126456848.jpg" class="card-img-top rounded mb-3"
+              alt="Desarrollo Social" style="height: 180px; object-fit: cover" />
+            <div class="card-body">
+              <h5 class="fw-bold text-danger mb-2">Desarrollo Social</h5>
+              <span class="badge bg-danger me-1 mb-1">Comunidades</span>
+              <span class="badge bg-success me-1 mb-1">Proyectos</span>
+              <span class="badge bg-primary mb-1">Juventud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animación hover cards -->
+    <style>
+      .transition {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .transition:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      }
+
+      .badge {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .badge:hover {
+        transform: scale(1.1);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </section>
+
+  <!-- La Unión Copán -->
+  <section id="la-union" class="py-5" data-aos="fade-up">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5" style="font-family: 'Poppins', sans-serif">
+        La Unión, Copán
+      </h2>
+
+      <!-- Carrusel centrado -->
+      <div class="row justify-content-center mb-5">
+        <div class="col-12 col-md-10">
+          <div id="unionCarousel" class="carousel slide shadow rounded" data-bs-ride="carousel">
+            <div class="carousel-inner rounded">
+              <div class="carousel-item active" data-bs-interval="3000">
+                <img src="img/WhatsApp Image 2025-08-22 at 2.20.58 PM.jpeg" class="d-block w-100 rounded"
+                  style="max-height: 450px; object-fit: cover" alt="La Unión Copán 1" />
+              </div>
+              <div class="carousel-item" data-bs-interval="3000">
+                <img src="img/WhatsApp Image 2025-08-22 at 2.20.58 PM (2).jpeg" class="d-block w-100 rounded"
+                  style="max-height: 450px; object-fit: cover" alt="La Unión Copán 2" />
+              </div>
+              <div class="carousel-item" data-bs-interval="3000">
+                <img src="img/WhatsApp Image 2025-08-22 at 2.20.58 PM (1).jpeg" class="d-block w-100 rounded"
+                  style="max-height: 450px; object-fit: cover" alt="La Unión Copán 3" />
+              </div>
+            </div>
+
+            <!-- Controles -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#unionCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#unionCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sección de información -->
+      <div class="row">
+        <div class="col-12 col-md-10 mx-auto">
+          <div class="p-4 rounded shadow-sm" style="background-color: #fff2e0" data-aos="fade-up" data-aos-delay="100">
+            <h4 class="fw-bold mb-3" style="font-family: 'Poppins', sans-serif">
+              Historia y Cultura
+            </h4>
+            <p class="text-secondary lead" style="font-family: 'Poppins', sans-serif">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id totam nostrum placeat obcaecati ex
+              distinctio
+              doloremque repellat, autem eius qui sapiente earum, commodi quibusdam alias quas voluptatum corporis?
+              Beatae, necessitatibus!<br /><br />
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea est placeat explicabo, doloribus nesciunt
+              obcaecati expedita eius soluta odit atque suscipit officiis architecto fuga quo incidunt animi
+              recusandae
+              voluptas magnam!
+            </p>
+            <a href="#" class="btn btn-outline-success px-4 py-2 mt-3">Conocer más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Galería de Fotos - Carrusel -->
+    <section id="galeria" class="py-5" style="background-color: #f8f9fa">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4" style="color:#014421">Galería de Fotos</h2>
+
+        <div id="carouselGaleria" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Imagen 1 -->
+            <div class="carousel-item active">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.57 PM (2).jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Paisaje en La Unión">
+              <div
+                class="carousel-caption d-none d-sm-block d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+            <!-- Imagen 2 -->
+            <div class="carousel-item">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.57 PM (3).jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Cultura en Copán">
+              <div
+                class="carousel-caption d-none d-sm-block  d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+            <!-- Imagen 3 -->
+            <div class="carousel-item">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.57 PM (4).jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Turismo en La Unión">
+              <div
+                class="carousel-caption d-none d-sm-block  d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+            <!-- Imagen 4 -->
+            <div class="carousel-item">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.57 PM.jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Turismo en La Unión">
+              <div
+                class="carousel-caption d-none d-sm-block  d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+            <!-- Imagen 5 -->
+            <div class="carousel-item">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.58 PM (1).jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Turismo en La Unión">
+              <div
+                class="carousel-caption d-none d-sm-block  d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+            <!-- Imagen 6 -->
+            <div class="carousel-item">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.58 PM (2).jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Turismo en La Unión">
+              <div
+                class="carousel-caption d-none d-sm-block  d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+            <!-- Imagen 7 -->
+            <div class="carousel-item">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.56 PM.jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Turismo en La Unión">
+              <div
+                class="carousel-caption d-none d-sm-block  d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+            <!-- Imagen 8 -->
+            <div class="carousel-item">
+              <img src="img/WhatsApp Image 2025-08-22 at 2.20.57 PM (1).jpeg"
+                class="d-block gallery-img w-100 rounded shadow" alt="Turismo en La Unión">
+              <div
+                class="carousel-caption d-none d-sm-block  d-md-block bg-dark bg-opacity-50 rounded p-3 animate__animated animate__fadeInUp">
+                <h5>Lugar de la foto</h5>
+                <p>Informacion resumida de la foto</p>
+                <a href="#" class="btn btn-success btn-sm">Más información</a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controles -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselGaleria" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-2"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselGaleria" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-2"></span>
+          </button>
+
+          <!-- Indicadores -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="3"></button>
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="4"></button>
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="5"></button>
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="6"></button>
+            <button type="button" data-bs-target="#carouselGaleria" data-bs-slide-to="7"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .gallery-img {
+        width: 100%;
+        max-width: 2000px;
+        /* Todas las fotos tendrán el mismo ancho */
+        height: 600px;
+        /* Altura fija */
+        object-fit: cover;
+        /* Recorta la imagen sin deformarla */
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+    </style>
+
+    <!-- Animaciones CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+
+
+    <!-- Animaciones hover y transición -->
+    <style>
+      .btn-outline-success {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .btn-outline-success:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        background-color: #d1f0d8;
+        color: #014421;
+        border-color: #28a745;
+      }
+    </style>
+  </section>
+
+  <!-- Sección Contacto -->
+  <section id="contacto" class="py-5" style="background-color: #f9fbff" data-aos="fade-up">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5" style="font-family: 'Poppins', sans-serif">
+        Contáctanos
+      </h2>
+
+      <div class="row g-4">
+        <!-- Formulario -->
+        <div class="col-12 col-md-6">
+          <div class="p-4 rounded shadow-sm" style="background-color: #edfff5" data-aos="fade-up" data-aos-delay="100">
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label fw-bold">Nombre completo</label>
+                <input type="text" class="form-control" id="name" placeholder="Escriba su nombre" />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label fw-bold">Correo electrónico</label>
+                <input type="email" class="form-control" id="email" placeholder="sucorreo@ejemplo.com" />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label fw-bold">Mensaje</label>
+                <textarea class="form-control" id="message" rows="5"
+                  placeholder="Escriba su mensaje aquí..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-success px-4 py-2">
+                Enviar
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Información lateral -->
+        <div class="col-12 col-md-6">
+          <div class="p-4 rounded shadow-sm h-100" style="background-color: #fdf4dc" data-aos="fade-up"
+            data-aos-delay="200">
+            <h5 class="fw-bold text-success mb-3">
+              Municipalidad de La Unión, Copán
+            </h5>
+            <p class="mb-2">
+              <i class="bi bi-geo-alt-fill text-primary"></i> Dirección:
+              Casco Urbano, La Unión, Honduras
+            </p>
+            <p class="mb-2">
+              <i class="bi bi-telephone-fill text-success"></i> Teléfono: +504
+              2651-0125
+            </p>
+            <p class="mb-2">
+              <i class="bi bi-envelope-fill text-warning"></i> Correo:
+              munilaunion1822@hotmail.com
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animaciones hover y botones -->
+    <style>
+      .btn-success {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .btn-success:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        background-color: #d1f0d8;
+        color: #014421;
+        border-color: #28a745;
+      }
+
+      input,
+      textarea {
+        transition: box-shadow 0.2s ease, border-color 0.2s ease;
+      }
+
+      input:focus,
+      textarea:focus {
+        box-shadow: 0 0 8px rgba(0, 128, 0, 0.2);
+        border-color: #28a745;
+      }
+    </style>
+  </section>
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js">
+    var carousel = document.querySelector('#heroCarousel');
+    var carouselInstance = new bootstrap.Carousel(carousel, {
+      interval: 5000,
+      ride: 'carousel',
+      pause: false
+    });
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      easing: "ease-in-out",
+      once: true,
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+  </div>
+  </div>
+</body>
+<footer class="pt-5 text-light" style="background: linear-gradient(135deg, #013220, #014421);" data-aos="fade-up">
+  <div class="container">
+    <div class="row g-5">
+      <!-- Logo / Descripción -->
+      <div class="col-12 col-md-4" data-aos="fade-right">
+        <img src="" alt="">
+        <h4 class="fw-bold text-success" style="font-family: 'Poppins', sans-serif">
+          Municipalidad de La Unión
+        </h4>
+        <p>
+          Trabajando por el desarrollo sostenible, la transparencia y el
+          bienestar de nuestra comunidad en Copán.
+        </p>
+      </div>
+
+      <!-- Enlaces rápidos -->
+      <div class="col-6 col-md-4" data-aos="fade-up">
+        <h5 class="fw-bold text-primary">Enlaces</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Inicio</a></li>
+          <li><a href="#" class="footer-link">Nosotros</a></li>
+          <li><a href="#" class="footer-link">Proyectos</a></li>
+          <li><a href="#" class="footer-link">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Redes sociales -->
+      <div class="col-6 col-md-4" data-aos="fade-left">
+        <h5 class="fw-bold text-warning">Síguenos</h5>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="footer-social facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="footer-social twitter"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="footer-social youtube"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="footer-social whatsapp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Línea -->
+    <hr class="border-light mt-4 mb-3" />
+
+    <!-- Derechos -->
+    <div class="text-center py-3"> <small class="text-white">© 2025 Municipalidad de La Unión, Copán. Todos los derechos
+        reservados.</small> </div>
+  </div>
+  </div>
+
+  <!-- Estilos -->
+  <style>
+    /* Links */
+    .footer-link {
+      display: inline-block;
+      color: #ddd;
+      margin: 5px 0;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .footer-link:hover {
+      color: #28a745;
+      transform: translateX(5px);
+    }
+
+    /* Redes sociales */
+    .footer-social {
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      transition: all 0.3s ease;
+    }
+
+    .footer-social:hover {
+      transform: scale(1.2) rotate(10deg);
+      color: white;
+    }
+
+    /* Colores por red */
+    .facebook:hover {
+      background: #1877f2;
+    }
+
+    .twitter:hover {
+      background: #1da1f2;
+    }
+
+    .youtube:hover {
+      background: #ff0000;
+    }
+
+    .whatsapp:hover {
+      background: #25d366;
+    }
+  </style>
+</footer>
+
+</html>
